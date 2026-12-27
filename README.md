@@ -121,7 +121,7 @@
 <p align="center"><b>CMS & Back-End Development</b></p>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=wordpress,php,mysql,mongodb,firebase,cpanel,aws&theme=dark&perline=7" height="48" alt="WordPress, PHP, MySQL, MongoDB, Firebase, cPanel and AWS" />
+    <img src="https://skillicons.dev/icons?i=wordpress,php,mysql,mongodb,firebase,nodejs,aws&theme=dark&perline=7" width="100%" style="max-width: 1000px;" alt="WordPress, PHP, MySQL, MongoDB, Firebase, Node.js and AWS" />
   </a>
 </p>
 
