@@ -120,14 +120,21 @@
 
 <p align="center"><b>CMS & Back-End Development</b></p>
 <p align="center">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=wordpress,php,mysql&theme=dark" width="100%" style="max-width: 300px;" alt="CMS and Back-End Technologies" /></a>
+  <img src="https://img.shields.io/badge/WordPress-0a0a0a?style=for-the-badge&logo=wordpress&logoColor=EF4444" alt="WordPress" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/PHP-0a0a0a?style=for-the-badge&logo=php&logoColor=EF4444" alt="PHP" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/MySQL-0a0a0a?style=for-the-badge&logo=mysql&logoColor=EF4444" alt="MySQL" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Elementor-0a0a0a?style=for-the-badge&logo=elementor&logoColor=EF4444" alt="Elementor" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/ACF-0a0a0a?style=for-the-badge&logo=wordpress&logoColor=EF4444" alt="Advanced Custom Fields" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Contact%20Form%207-0a0a0a?style=for-the-badge&logo=wordpress&logoColor=EF4444" alt="Contact Form 7" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/REST%20APIs-0a0a0a?style=for-the-badge&logo=fastapi&logoColor=EF4444" alt="REST APIs" />
 </p>
 
-<p align="center"><b>Backend, Cloud & Databases</b></p>
-<p align="center">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=php,mysql,wordpress,github&theme=dark" width="100%" style="max-width: 360px;" alt="Backend, CMS and Database Tools" /></a>
-</p>
-<p align="center"><sub>PHP • MySQL • WordPress • REST APIs</sub></p>
 
 <p align="center"><b>Design, Development & Collaboration Tools</b></p>
 <p align="center">
