@@ -123,6 +123,12 @@
   <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=wordpress,php,mysql&theme=dark" width="100%" style="max-width: 300px;" alt="CMS and Back-End Technologies" /></a>
 </p>
 
+<p align="center"><b>Backend, Cloud & Databases</b></p>
+<p align="center">
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=php,mysql,wordpress,github&theme=dark" width="100%" style="max-width: 360px;" alt="Backend, CMS and Database Tools" /></a>
+</p>
+<p align="center"><sub>PHP • MySQL • WordPress • REST APIs</sub></p>
+
 <p align="center"><b>Design, Development & Collaboration Tools</b></p>
 <p align="center">
   <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=figma,xd,ps,git,github,vscode&theme=dark" width="100%" style="max-width: 400px;" alt="Design and Development Tools" /></a>
@@ -172,6 +178,14 @@
 
 ---
 
+<h2 align="center">⚡ Contribution Journey</h2>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake Animation" />
+</p>
+
+---
+
 <h2 align="center">⚡ What I Focus On</h2>
 
 <p align="center">
@@ -185,13 +199,37 @@
 
 <p align="center"><i>Have a web project, development challenge or collaboration idea? Let's connect and build something meaningful.</i></p>
 
-<p align="center">
-  <a href="https://in.linkedin.com/in/shamim-imtiyaz-11a3406b" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-DC2626?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a0a0a" alt="LinkedIn" /></a>
-  &nbsp;&nbsp;
-  <a href="https://imtiyaz-portfolio-next-js.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-View%20My%20Work-DC2626?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0a0a0a" alt="Portfolio" /></a>
-  &nbsp;&nbsp;
-  <a href="mailto:imtiyazshamim@gmail.com"><img src="https://img.shields.io/badge/Email-Let's%20Talk-DC2626?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0a0a0a" alt="Email" /></a>
-</p>
+<table border="0" align="center">
+<tr>
+  <td align="center" width="220" style="padding: 16px;">
+    <a href="https://in.linkedin.com/in/shamim-imtiyaz-11a3406b" target="_blank">
+      <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" width="60" height="60" alt="LinkedIn" />
+      <br /><br />
+      <img src="https://img.shields.io/badge/LinkedIn-Connect-DC2626?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a0a0a" alt="LinkedIn Connect" />
+    </a>
+    <br />
+    <sub><b>Professional Network</b></sub>
+  </td>
+  <td align="center" width="220" style="padding: 16px;">
+    <a href="https://imtiyaz-portfolio-next-js.vercel.app/" target="_blank">
+      <img src="https://skillicons.dev/icons?i=vercel&theme=dark" width="60" height="60" alt="Portfolio" />
+      <br /><br />
+      <img src="https://img.shields.io/badge/Portfolio-View%20My%20Work-DC2626?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0a0a0a" alt="Portfolio" />
+    </a>
+    <br />
+    <sub><b>Projects & Web Work</b></sub>
+  </td>
+  <td align="center" width="220" style="padding: 16px;">
+    <a href="mailto:imtiyazshamim@gmail.com">
+      <img src="https://skillicons.dev/icons?i=gmail&theme=dark" width="60" height="60" alt="Email" />
+      <br /><br />
+      <img src="https://img.shields.io/badge/Email-Contact%20Me-DC2626?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0a0a0a" alt="Email" />
+    </a>
+    <br />
+    <sub><b>Direct Collaboration</b></sub>
+  </td>
+</tr>
+</table>
 
 <p align="center">
   <b>SHAMIM IMTIYAZ</b><br />
