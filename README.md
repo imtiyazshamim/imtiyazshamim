@@ -121,7 +121,7 @@
 <p align="center"><b>CMS & Back-End Development</b></p>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=wordpress,php,mysql,elementor,acf,contactform7,restapi&theme=dark&perline=7" alt="WordPress, PHP, MySQL, Elementor, Advanced Custom Fields, Contact Form 7 and REST APIs" />
+    <img src="https://skillicons.dev/icons?i=wordpress,php,mysql,mongodb,firebase,cpanel,aws&theme=dark&perline=7" height="48" alt="WordPress, PHP, MySQL, MongoDB, Firebase, cPanel and AWS" />
   </a>
 </p>
 
